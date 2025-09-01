@@ -1,0 +1,8 @@
+../Drivers/DR_servo.c:21:6:Initservo	8	static
+../Drivers/DR_servo.c:32:6:pbajo	8	static
+../Drivers/DR_servo.c:37:6:pbajo2	8	static
+../Drivers/DR_servo.c:42:6:pbajo3	8	static
+../Drivers/DR_servo.c:48:6:palto	8	static
+../Drivers/DR_servo.c:53:6:palto2	8	static
+../Drivers/DR_servo.c:58:6:palto3	8	static
+../Drivers/DR_servo.c:64:6:pos	8	static

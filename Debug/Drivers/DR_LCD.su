@@ -1,0 +1,5 @@
+../Drivers/DR_LCD.c:16:6:LCD_Starup	16	static
+../Drivers/DR_LCD.c:84:6:LCD_Flush	8	static
+../Drivers/DR_LCD.c:90:6:LCD_Push	16	static
+../Drivers/DR_LCD.c:113:9:LCD_Pop	16	static
+../Drivers/DR_LCD.c:124:6:LCD_SendData	16	static

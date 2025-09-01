@@ -1,0 +1,3 @@
+../Primitivas/PR_UART.c:4:6:TransmitirMsg	24	static
+../Primitivas/PR_UART.c:20:6:TransmitirByte	16	static
+../Primitivas/PR_UART.c:26:9:RecibirSerie	8	static

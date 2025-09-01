@@ -1,0 +1,6 @@
+../Drivers/DR_UART.c:11:6:UART1_Init	8	static
+../Drivers/DR_UART.c:43:6:UART1_IRQHandler	16	static
+../Drivers/DR_UART.c:67:9:PopTx	16	static
+../Drivers/DR_UART.c:81:9:PopRx	16	static
+../Drivers/DR_UART.c:96:6:PushTx	16	static
+../Drivers/DR_UART.c:106:6:PushRx	16	static

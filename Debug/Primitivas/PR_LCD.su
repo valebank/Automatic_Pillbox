@@ -1,0 +1,2 @@
+../Primitivas/PR_LCD.c:11:6:LCD_Display	32	static
+../Primitivas/PR_LCD.c:30:6:LCD_Clear	8	static

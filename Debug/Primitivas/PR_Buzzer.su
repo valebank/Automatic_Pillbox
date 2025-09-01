@@ -1,0 +1,4 @@
+../Primitivas/PR_Buzzer.c:13:6:Buzzer	8	static
+../Primitivas/PR_Buzzer.c:19:6:TimerBajo	8	static
+../Primitivas/PR_Buzzer.c:25:6:TimerAlto	8	static
+../Primitivas/PR_Buzzer.c:32:6:ApagarTimer	8	static

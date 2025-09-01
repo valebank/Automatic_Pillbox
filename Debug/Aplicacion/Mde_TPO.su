@@ -1,0 +1,5 @@
+../Aplicacion/Mde_TPO.c:20:6:Mde_TPO	8	static
+../Aplicacion/Mde_TPO.c:117:6:Timer_Led	8	static
+../Aplicacion/Mde_TPO.c:123:9:itoa	24	static
+../Aplicacion/Mde_TPO.c:130:6:Timer_NoPas	8	static
+../Aplicacion/Mde_TPO.c:135:6:ClearDisplay	8	static

@@ -1,0 +1,3 @@
+../Primitivas/PR_TImers.c:8:6:TimerStart	24	static
+../Primitivas/PR_TImers.c:15:6:TimerStop	16	static
+../Primitivas/PR_TImers.c:21:6:TimerEvent	16	static
